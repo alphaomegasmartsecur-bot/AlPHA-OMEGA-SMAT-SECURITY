@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Alpha Omega Smart Security — Portaria & Segurança</title>
+  <meta name="description" content="Portaria 24h, controle de acesso, monitoramento por câmeras e equipe treinada. Atendemos Sorocaba e região." />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&family=Roboto:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="site" role="main">
+    <header>
+      <a class="brand" href="#">
+        <div class="logo" aria-hidden="true">AO</div>
+        <div>
+          <div style="font-family:Montserrat, sans-serif; font-weight:700; color:var(--primary)">Alpha Omega</div>
+          <div style="font-size:13px; color:var(--muted)">Smart Security</div>
+        </div>
+      </a>
+
+      <nav aria-label="menu">
+        <a href="#servicos">Serviços</a>
+        <a href="#sobre">Sobre</a>
+        <a href="#depoimentos">Depoimentos</a>
+        <a href="#contato" class="cta">Solicite um Orçamento</a>
+      </nav>
+    </header>
+
+    <section class="hero" aria-label="Segurança 24 horas">
+      <div class="hero-inner">
+        <h1>Segurança e controle de acesso com confiança 24 horas</h1>
+        <p>Portaria presencial e remota, CFTV, rondas e profissionais treinados. Protegendo condomínios, empresas e patrimônios em Sorocaba e região.</p>
+        <div class="actions">
+          <a class="cta" href="#contato" title="Peça um orçamento">Solicitar Orçamento</a>
+          <a href="https://wa.me/5515998446954?text=Olá%20Alpha%20Omega%20-%20quero%20um%20orçamento" target="_blank" rel="noopener" class="cta" style="background:#25D366;">Abrir WhatsApp</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="servicos" aria-labelledby="servicos-title">
+      <h2 id="servicos-title">Nossos Serviços</h2>
+      <div class="grid">
+        <article class="card">
+          <h3>Portaria Presencial</h3>
+          <p>Profissionais uniformizados e treinados para controle de entrada, vistoria e suporte ao condomínio/empreendimento.</p>
+        </article>
+        <article class="card">
+          <h3>Portaria Remota</h3>
+          <p>Solução inteligente com redução de custos, vigilância por câmeras e atendimento remoto em tempo real.</p>
+        </article>
+        <article class="card">
+          <h3>Controle de Acesso</h3>
+          <p>Leitores biométricos, catracas, tag e integração com sistemas para maior segurança e rastreabilidade.</p>
+        </article>
+        <article class="card">
+          <h3>Monitoramento CFTV</h3>
+          <p>Projetos e instalação de câmeras IP/HD com gravação e acesso remoto via aplicativo.</p>
+        </article>
+        <article class="card">
+          <h3>Rondas e Patrimonial</h3>
+          <p>Rondas motorizadas, ronda a pé e serviços de escolta patrimonial conforme necessidade do cliente.</p>
+        </article>
+        <article class="card">
+          <h3>Consultoria em Segurança</h3>
+          <p>Avaliação de riscos, projetos personalizados e planos de contingência.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="two-col" id="contato">
+      <div>
+        <h3 id="depoimentos">Depoimentos</h3>
+        <div class="testimonial">
+          <p>"Equipe extremamente profissional — controle de acesso eficiente e atendimento 24 horas. Recomendo!"</p>
+          <div class="author">Condomínio Jardim das Flores</div>
+        </div>
+        <div class="testimonial">
+          <p>"Redução de ocorrências depois da implantação da portaria remota. Atendimento rápido e tecnologia de ponta."</p>
+          <div class="author">Empresa Logística São Paulo</div>
+        </div>
+      </div>
+      <aside class="card">
+        <h3>Peça um Orçamento</h3>
+        <form id="contactForm" onsubmit="handleForm(event)">
+          <label>Nome</label>
+          <input type="text" id="name" required>
+          <label>E-mail</label>
+          <input type="email" id="email" required>
+          <label>Telefone</label>
+          <input type="text" id="phone" required>
+          <label>Mensagem</label>
+          <textarea id="message"></textarea>
+          <button type="submit" class="btn">Enviar</button>
+        </form>
+        <a href="https://wa.me/5515998446954?text=Olá%20Alpha%20Omega%20-%20gostaria%20de%20um%20orçamento" target="_blank" class="btn" style="background:#25D366;margin-top:8px;">WhatsApp</a>
+      </aside>
+    </section>
+
+    <footer>
+      <div>© Alpha Omega Smart Security — Todos os direitos reservados.</div>
+      <div>CNPJ: 56.956.746/0001-28 — Rua Capitao Luiz Baddini, 181 — Sorocaba, SP</div>
+    </footer>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
